@@ -1,15 +1,15 @@
 module knative.dev/eventing-github
 
-go 1.18
+go 1.23.0
 
 require (
 	github.com/cloudevents/sdk-go/v2 v2.13.0
-	github.com/google/go-cmp v0.5.8
+	github.com/google/go-cmp v0.5.9
 	github.com/google/go-github/v31 v31.0.0
 	github.com/kelseyhightower/envconfig v1.4.0
 	github.com/stretchr/testify v1.8.0
 	go.uber.org/zap v1.21.0
-	golang.org/x/oauth2 v0.0.0-20220223155221-ee480838109b
+	golang.org/x/oauth2 v0.27.0
 	gopkg.in/go-playground/webhooks.v5 v5.13.0
 	k8s.io/api v0.25.4
 	k8s.io/apimachinery v0.25.4
